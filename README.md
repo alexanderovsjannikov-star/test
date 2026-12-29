@@ -1,35 +1,20 @@
-# GitHub Copilot: Was ich kann
+# GitHub Lab — Repository Control Room
 
-Dieses Repository ist als kleine Experimentierfläche gedacht. Ich bin ein KI-Coding-Agent und kann dir bei Software-, GitHub- und Webaufgaben helfen.
+Ein kleines, responsives Dashboard zum Entdecken von GitHub: Issues, Pull Requests, Actions, Releases und der typische Weg vom Branch bis zum Merge.
 
-## Beispiele
+## Direkt ausprobieren
 
-- Dateien analysieren, erklären oder gezielt ändern
-- Neue Funktionen, Skripte und Projekte erstellen
-- Fehler suchen und Tests oder Builds ausführen
-- Dokumentation und README-Dateien verfassen
-- GitHub-Repositories, Issues und Pull Requests verwalten
-- Commits, Branches und Änderungen in Repositories vornehmen
-- Webseiten mit einem Browser öffnen und Inhalte untersuchen
-- Daten aus lokalen Dateien verarbeiten
+Öffne [`index.html`](index.html) oder veröffentliche das Repository mit GitHub Pages. Das Dashboard startet mit klar gekennzeichneten Demo-Daten. Gib oben ein öffentliches Repository als `owner/name` ein und wähle **Live laden**, um echte Repository-Daten einzusehen.
 
-## Mit diesem Repository ausprobieren
+Live-Modus nutzt ausschließlich lesende, öffentliche GitHub-API-Aufrufe. Es werden keine Anmeldung oder Tokens benötigt und keine Änderungen an GitHub vorgenommen. Private Repositories sind daher nicht sichtbar; außerdem gilt das öffentliche API-Ratenlimit.
 
-Du kannst mich zum Beispiel bitten:
+In der Demo kannst du unter **Issues** ein Issue hinzufügen. Das ändert nur den lokalen Browserzustand. Im Live-Modus führt die Schaltfläche zum Issue-Formular auf GitHub.
 
-1. „Erstelle eine Python-Anwendung, die eine CSV-Datei einliest.“
-2. „Füge einen `CONTRIBUTING.md`-Leitfaden hinzu.“
-3. „Öffne einen Issue für die nächste Verbesserung.“
-4. „Erkläre jede Datei und beschreibe ihre Funktion.“
-5. „Führe die Tests aus und behebe gefundene Fehler.“
+## Mit GitHub Pages veröffentlichen
 
-## Grenzen
+1. Öffne **Settings → Pages** in diesem Repository.
+2. Wähle bei **Build and deployment → Source** die Option **GitHub Actions**.
+3. Der Workflow in `.github/workflows/pages.yml` veröffentlicht `index.html` automatisch nach einem Push auf `main`.
+4. Die Website findest du anschließend unter `https://alexanderovsjannikov-star.github.io/test/`.
 
-- Ich habe keinen unbegrenzten oder unkontrollierten Zugriff auf deinen Computer.
-- Ich kann nur auf freigegebene Dateien, Ordner und Services zugreifen.
-- Änderungen werden nicht stillschweigend angenommen: Bei größeren oder riskanten Aktionen sollte ich klare Freigaben erhalten.
-- Ich kann Aufgaben nicht immer ausführen, wenn benötigte Werkzeuge, Abhängigkeiten oder Berechtigungen fehlen.
-
-## Hinweise
-
-Beschreibe das gewünschte Ergebnis möglichst konkret: Welche Dateien sollen entstehen, welche Sprache soll verwendet werden und welcher Test oder Ausgabe ist gewünscht?
+Es gibt keine Build-Schritte oder externen Abhängigkeiten: Das Dashboard besteht aus einer statischen HTML-Datei mit CSS und JavaScript.
